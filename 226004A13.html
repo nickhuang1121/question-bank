@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hant" class="is-dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <title>民俗調理業傳統整復推拿單一級學科測試題庫（含職業安全衛生共同科目）｜證照題庫練習平台</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="tool-backdrop" id="toolBackdrop" data-action="close-tools" hidden></div>
+
+      <div class="tool-panel" id="toolPanel" role="dialog" aria-label="工具選單" hidden>
+        <button class="tool-panel__close" type="button" data-action="close-tools" aria-label="關閉工具選單">×</button>
+
+        <header class="app-header">
+          <a class="app-header__brand" href="index.html" aria-label="回科目首頁">
+            <span class="app-header__mark" id="siteBankId" aria-hidden="true">題庫</span>
+            <span class="app-header__title" id="siteTitle">證照題庫練習平台</span>
+          </a>
+
+          <form class="app-header__search" id="globalSearchForm" role="search">
+            <label class="u-sr-only" for="globalSearchInput">搜尋題庫</label>
+            <input id="globalSearchInput" class="input input--search" type="search" placeholder="搜尋題號、題目、選項">
+          </form>
+
+          <div class="app-header__actions">
+            <button class="button button--ghost" type="button" data-action="last-reading">上次閱讀</button>
+            <button class="icon-button" type="button" data-action="cycle-font-size" aria-label="切換文字大小" title="切換文字大小">
+              <span aria-hidden="true">字</span>
+            </button>
+            <button class="icon-button" type="button" data-action="toggle-theme" aria-label="切換深色模式" title="切換深色模式">
+              <span aria-hidden="true">◐</span>
+            </button>
+          </div>
+        </header>
+
+        <nav class="app-nav" aria-label="主要功能">
+          <button class="app-nav__item is-active" type="button" data-nav="home">首頁</button>
+          <button class="app-nav__item" type="button" data-nav="reader">題庫閱讀</button>
+          <button class="app-nav__item" type="button" data-nav="practice">分類練習</button>
+          <button class="app-nav__item" type="button" data-nav="exam">模擬考</button>
+          <button class="app-nav__item" type="button" data-nav="wrong">錯題本</button>
+          <button class="app-nav__item" type="button" data-nav="favorites">收藏題</button>
+          <button class="app-nav__item" type="button" data-nav="stats">統計資料</button>
+        </nav>
+      </div>
+
+      <main class="app-main" id="appRoot" tabindex="-1"></main>
+    </div>
+
+    <div class="float-actions" aria-label="閱讀操作">
+      <button class="float-actions__button" type="button" data-action="toggle-tools" title="工具選單" aria-label="工具選單" aria-controls="toolPanel" aria-expanded="false">⚙</button>
+      <button class="float-actions__button" type="button" data-action="top" title="回到頂端" aria-label="回到頂端">↑</button>
+      <button class="float-actions__button" type="button" data-action="current-reading" title="目前閱讀位置" aria-label="目前閱讀位置">◎</button>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script>
+      window.ExamPageConfig = {
+        bankId: '226004A13',
+        title: '民俗調理業傳統整復推拿單一級學科測試題庫（含職業安全衛生共同科目）',
+        sources: [
+          { bankId: '226004A13' },
+          { bankId: '900060A18', sectionStart: 5 }
+        ]
+      };
+    </script>
+    <script src="js/data/226004A13.js" defer></script>
+    <script src="js/data/900060A18.js" defer></script>
+    <script src="js/data/compose.js" defer></script>
+    <script src="js/storage.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/search.js" defer></script>
+    <script src="js/reader.js" defer></script>
+    <script src="js/quiz.js" defer></script>
+    <script src="js/exam.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
